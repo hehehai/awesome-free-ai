@@ -1,0 +1,39 @@
+id: audiosmith
+name: AudioSmith
+category: audio
+url: https://actnow.dev/audiosmith
+signup_url: https://github.com/hehehai/AudioSmith/releases
+summary: Free open-source Mac app for text-to-speech, voice design and cloning, audiobooks, video dubbing and transcription, with models that run on the Mac.
+free_type: open-source
+limits: null
+open_source:
+  license: AGPL-3.0
+  repo: https://github.com/hehehai/AudioSmith
+access:
+- app
+- api
+requires:
+  account: false
+  credit_card: false
+  phone: false
+commercial_use: null
+tos: ok
+data_use: null
+tags:
+- text-to-speech
+- voice-cloning
+- speech-to-text
+- open-source
+- macos
+affiliation: none
+notes: "Disclosure: submitted by the maker of AudioSmith. Needs macOS 15 or later on Apple silicon and 1.3 to 17 GB of model downloads. GitHub Releases need no account; the download on actnow.dev asks for a free one. Model weights keep their own licences, and the optional OmniVoice model is non-commercial."
+status: unverified
+last_verified: null
+added: '2026-12-27'
+evidence:
+- url: https://actnow.dev/audiosmith
+  quote: "Free and open source (AGPL-3.0)"
+  checked: '2026-12-27'
+- url: https://github.com/hehehai/AudioSmith
+  quote: "No account or cloud service is required."
+  checked: '2026-12-27'
