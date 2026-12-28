@@ -37,3 +37,6 @@ evidence:
 - url: https://github.com/hehehai/AudioSmith
   quote: "No account or cloud service is required."
   checked: '2026-12-27'
+- url: https://github.com/hehehai/AudioSmith
+  quote: "OpenAI-compatible API on http://127.0.0.1:3901/v1 : speech, transcriptions, translations, models and voices."
+  checked: '2026-12-28'
