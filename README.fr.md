@@ -22,7 +22,7 @@ Tous les services d'IA gratuits dans une seule liste : API LLM gratuites, applic
 ## Le reçu
 
 ```text
-AWESOME FREE AI                           2026-12-30
+AWESOME FREE AI                           2026-12-31
 ----------------------------------------------------
  94  API LLM                                   $0.00
  21  Applications de chat                      $0.00
@@ -570,4 +570,4 @@ N'abusez pas des offres gratuites, sinon les fournisseurs les supprimeront. Les 
 
 Données : [CC0-1.0](data/LICENSE). Code : [MIT](LICENSE).
 
-<sub>Mis à jour: 2026-12-30</sub>
+<sub>Mis à jour: 2026-12-31</sub>

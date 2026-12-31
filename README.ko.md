@@ -22,7 +22,7 @@
 ## 영수증
 
 ```text
-AWESOME FREE AI                           2026-12-30
+AWESOME FREE AI                           2026-12-31
 ----------------------------------------------------
  94  LLM API                                   $0.00
  21  채팅 앱                                   $0.00
@@ -570,4 +570,4 @@ YAML이 어렵나요? [서비스 제안](https://github.com/yanstd888/awesome-fr
 
 데이터: [CC0-1.0](data/LICENSE). 코드: [MIT](LICENSE).
 
-<sub>업데이트: 2026-12-30</sub>
+<sub>업데이트: 2026-12-31</sub>
