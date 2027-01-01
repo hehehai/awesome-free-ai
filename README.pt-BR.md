@@ -22,7 +22,7 @@ Todos os serviços de IA grátis em uma só lista: APIs de LLM grátis, apps de 
 ## O recibo
 
 ```text
-AWESOME FREE AI                           2026-12-31
+AWESOME FREE AI                           2027-01-01
 ----------------------------------------------------
  94  APIs de LLM                               $0.00
  21  Apps de chat                              $0.00
@@ -570,4 +570,4 @@ Não abuse dos níveis grátis, ou os provedores vão removê-los. Os limites mu
 
 Dados: [CC0-1.0](data/LICENSE). Código: [MIT](LICENSE).
 
-<sub>Atualizado: 2026-12-31</sub>
+<sub>Atualizado: 2027-01-01</sub>
